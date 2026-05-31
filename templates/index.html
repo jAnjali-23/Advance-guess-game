@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Guess Game</title><link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head><body><div class="container"><h1>Guess The Number</h1>
+
+<p class="subtitle">
+    Guess a number between 1 and 100
+</p>
+
+<input type="number" id="guessInput" placeholder="Enter Number">
+
+<button onclick="checkGuess()">
+    Submit Guess
+</button>
+
+<div id="message"></div>
+
+<div class="info">
+    <p>Attempts: <span id="attempts">0</span></p>
+    <p>Score: <span id="score">0</span></p>
+    <p>High Score: <span id="highscore">0</span></p>
+</div>
+
+</div><script src="{{ url_for('static', filename='script.js') }}"></script></body>
+</html>
